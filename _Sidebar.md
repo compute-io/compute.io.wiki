@@ -1,8 +1,13 @@
 * Statistics
-  - Rank
-    - Median
-    - Quantile
-    - Beep
-  - Mean
-  - Variance
-  - StDev
+  - [[Min | Statistics - Min]]
+  - [[Max | Statistics - Max]]
+  - [[Range | Statistics - Range]]
+  - [[Sum | Statistics - Sum]]
+  - [[Product | Statistics - Prod]]
+  - [[Mean | Statistics - Mean]]
+  - [[Variance | Statistics - Variance]]
+  - [[Standard Deviation | Statistics - StDev]]
+  - [[Skewness | Statistics - Skewness]]
+  - [[Kurtosis | Statistics - Kurtosis]]
+  - [[Mode | Statistics - Mode]]
+  - [[Rank | Statistics - Rank]]
