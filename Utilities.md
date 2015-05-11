@@ -1,10 +1,10 @@
-- [polyval](#polyval)
-- [find](#find)
-- [dims](#dims)
-- [issorted](#issorted)
-- [flatten](#flatten)
+* [polyval](#polyval)
+* [find](#find)
+* [dims](#dims)
+* [issorted](#issorted)
+* [flatten](#flatten)
 
-
+===
 <a name="polyval"></a>
 #### [compute.polyval( coef, x[, opts] )](https://github.com/compute-io/polynomial)
 

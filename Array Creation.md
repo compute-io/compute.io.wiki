@@ -1,3 +1,14 @@
+* [linspace](#linspace)
+* [incrspace](#incrspace)
+* [indexspace](#indexspace)
+* [logspace](#logspace)
+* [datespace](#datespace)
+* [incrdatespace](#incrdatespace)
+* [zip](#zip)
+* [unzip](#unzip)
+
+
+===
 <a name="linspace"></a>
 #### [compute.linspace( start, stop[, length] )](https://github.com/compute-io/linspace)
 
