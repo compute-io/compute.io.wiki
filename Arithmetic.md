@@ -1,3 +1,11 @@
+- [add](#add)
+- [subtract](#subtract)
+- [multiply](#multiply)
+- [divide](#divide)
+- [roundn](#roundn)
+- [diff](#diff)
+
+---
 <a name="add"></a>
 #### [compute.add( arr, x )](https://github.com/compute-io/add)
 
@@ -12,6 +20,7 @@ compute.add( data, 5.5 );
 Note: mutates the input `array`.
 
 
+===
 <a name="subtract"></a>
 #### [compute.subtract( arr, x )](https://github.com/compute-io/subtract)
 
@@ -26,6 +35,8 @@ compute.subtract( data, 5.5 );
 Note: mutates the input `array`.
 
 
+
+===
 <a name="multiply"></a>
 #### [compute.multiply( arr, x )](https://github.com/compute-io/multiply)
 
@@ -39,6 +50,9 @@ compute.multiply( data, 5.5 );
 
 Note: mutates the input `array`.
 
+
+
+===
 <a name="divide"></a>
 #### [compute.divide( arr, x )](https://github.com/compute-io/divide)
 
@@ -53,6 +67,7 @@ compute.divide( data, 5.5 );
 Note: mutates the input `array`.
 
 
+===
 <a name="roundn"></a>
 #### [compute.roundn( x, n )](https://github.com/compute-io/roundn)
 
@@ -74,6 +89,7 @@ compute.roundn( data, -2 );
 Note: if provided an `array`, the `array` is mutated.
 
 
+===
 <a name="diff"></a>
 #### [compute.diff( arr )](https://github.com/compute-io/diff)
 

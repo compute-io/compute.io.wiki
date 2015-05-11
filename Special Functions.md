@@ -1,3 +1,12 @@
+- [abs](#abs)
+- [sqrt](#sqrt)
+- [signum](#signum)
+- [erf](#erf)
+- [erfc](#erfc)
+- [erfinv](#erfinv)
+- [erfcinv](#erfcinv)
+
+---
 <a name="abs"></a>
 #### [compute.abs( arr )](https://github.com/compute-io/abs)
 
@@ -12,6 +21,7 @@ compute.abs( data );
 Note: mutates the input `array`.
 
 
+===
 <a name="sqrt"></a>
 #### [compute.sqrt( arr )](https://github.com/compute-io/sqrt)
 
@@ -26,6 +36,7 @@ compute.sqrt( data );
 Note: mutates the input `array`.
 
 
+===
 <a name="signum"></a>
 #### [compute.signum( x[, opts] )](https://github.com/compute-io/signum)
 
@@ -65,6 +76,7 @@ For additional `options`, see [compute-signum](https://gitub.com/compute-io/sign
 
 
 
+===
 <a name="erf"></a>
 #### [compute.erf( x )](https://github.com/compute-io/erf)
 
@@ -77,6 +89,7 @@ var x = compute.erf( data );
 ```
 
 
+===
 <a name="erfc"></a>
 #### [compute.erfc( x )](https://github.com/compute-io/erfc)
 
@@ -88,6 +101,8 @@ var data = [ -10, -1, 0, 1, 10 ];
 var x = compute.erfc( data );
 ```
 
+
+===
 <a name="erfinv"></a>
 #### [compute.erfinv( x )](https://github.com/compute-io/erfinv)
 
@@ -100,6 +115,7 @@ var x = compute.erfinv( data );
 ```
 
 
+===
 <a name="erfcinv"></a>
 #### [compute.erfcinv( x )](https://github.com/compute-io/erfcinv)
 

@@ -1,3 +1,11 @@
+- [eq](#eq)
+- [neq](#neq)
+- [gt](#gt)
+- [geq](#geq)
+- [lt](#lt)
+- [leq](#leq)
+
+---
 <a name="eq"></a>
 #### [compute.eq( arr, x[, opts] )](https://github.com/compute-io/eq)
 
@@ -19,6 +27,7 @@ out = compute.eq( data, [ 3, 4, 1, 7, 4 ] );
 For function `options`, see [compute-eq](https://github.com/compute-io/eq).
 
 
+===
 <a name="neq"></a>
 #### [compute.neq( arr, x[, opts] )](https://github.com/compute-io/neq)
 
@@ -40,7 +49,7 @@ out = compute.neq( data, [ 3, 4, 1, 7, 4 ] );
 For function `options`, see [compute-neq](https://github.com/compute-io/neq).
 
 
-
+===
 <a name="gt"></a>
 #### [compute.gt( arr, x[, opts] )](https://github.com/compute-io/gt)
 
@@ -116,7 +125,7 @@ For additional `options`, see [compute-gt](https://github.com/compute-io/gt).
 
 
 
-
+===
 <a name="geq"></a>
 #### [compute.geq( arr, x[, opts] )](https://github.com/compute-io/geq)
 
@@ -193,7 +202,7 @@ For additional `options`, see [compute-geq](https://github.com/compute-io/geq).
 
 
 
-
+===
 <a name="lt"></a>
 #### [compute.lt( arr, x[, opts] )](https://github.com/compute-io/lt)
 
@@ -268,7 +277,7 @@ var out = compute.lt( data, arr, {
 For additional `options`, see [compute-lt](https://github.com/compute-io/lt).
 
 
-
+===
 <a name="leq"></a>
 #### [compute.leq( arr, x[, opts] )](https://github.com/compute-io/leq)
 

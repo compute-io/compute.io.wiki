@@ -1,3 +1,8 @@
+- [reverse](#reverse)
+- [shuffle](#shuffle)
+- [circshift](#circshift)
+
+---
 <a name="reverse"></a>
 #### [compute.reverse( arr[, opts] )](https://github.com/compute-io/reverse)
 
@@ -25,6 +30,7 @@ console.log( arr === out );
 ```
 
 
+===
 <a name="shuffle"></a>
 #### [compute.shuffle( arr )](https://github.com/compute-io/shuffle)
 
@@ -39,6 +45,7 @@ compute.shuffle( arr );
 Note: the `array` is mutated.
 
 
+===
 <a name="circshift"></a>
 #### [compute.circshift( x, k )](https://github.com/compute-io/circshift)
 

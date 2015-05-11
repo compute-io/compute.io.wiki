@@ -1,3 +1,10 @@
+- [isnumeric](#isnumeric)
+- [isnan](#isnan)
+- [isfinite](#isfinite)
+- [isinteger](#isinteger)
+- [isinf](#isinf)
+
+---
 <a name="isnumeric"></a>
 #### [compute.isnumeric( arr )](https://github.com/compute-io/isnumeric)
 
@@ -9,6 +16,7 @@ var out = compute.isnumeric( [ 2, '3', 5, 4, null, NaN ] );
 ```
 
 
+===
 <a name="isnan"></a>
 #### [compute.isnan( arr )](https://github.com/compute-io/isnan)
 
@@ -20,6 +28,7 @@ var out = compute.isnan( [ 2, '3', 5, 4, null ] );
 ```
 
 
+===
 <a name="isfinite"></a>
 #### [compute.isfinite( arr )](https://github.com/compute-io/isfinite)
 
@@ -31,6 +40,7 @@ var out = compute.isfinite( [ 2, 1/0, 'beep', 5, 4, -1/0, null, NaN ] );
 ```
 
 
+===
 <a name="isinteger"></a>
 #### [compute.isinteger( arr )](https://github.com/compute-io/isinteger)
 
@@ -43,6 +53,7 @@ var out = compute.isinteger( [ 2, 1/0, 'beep', 0, -4, 3.14, null, NaN ] );
 
 
 
+===
 <a name="isinf"></a>
 #### [compute.isinf( arr )](https://github.com/compute-io/isinf)
 
