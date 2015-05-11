@@ -1,3 +1,10 @@
+- [polyval](#polyval)
+- [find](#find)
+- [dims](#dims)
+- [issorted](#issorted)
+- [flatten](#flatten)
+
+
 <a name="polyval"></a>
 #### [compute.polyval( coef, x[, opts] )](https://github.com/compute-io/polynomial)
 
@@ -59,6 +66,7 @@ var results = compute.find( arr, opts, condition );
 For further documentation, see the [compute-find](https://github.com/compute-io/find) module.
 
 
+
 <a name="dims"></a>
 #### [compute.dims( arr[, max] )](https://github.com/compute-io/dims)
 
@@ -77,6 +85,7 @@ d = compute.dims( data );
 ```
 
 To limit the number of dimensions returned, set the `max` option.
+
 
 
 
