@@ -8,7 +8,7 @@
 * [unzip](#unzip)
 
 
-===
+---
 <a name="linspace"></a>
 #### [compute.linspace( start, stop[, length] )](https://github.com/compute-io/linspace)
 
@@ -19,7 +19,7 @@ var arr = compute.linspace( 0, 100, 6 );
 // returns [ 0, 20, 40, 60, 80, 100 ]
 ```
 
-
+===
 <a name="incrspace"></a>
 #### [compute.incrspace( start, stop[, increment] )](https://github.com/compute-io/incrspace)
 
@@ -31,6 +31,7 @@ var arr = compute.incrspace( 0, 11, 2 );
 ```
 
 
+===
 <a name="indexspace"></a>
 #### [compute.indexspace( str, len )](https://github.com/compute-io/indexspace)
 
@@ -86,7 +87,7 @@ For further details about syntax and additional examples, see [compute-indexspac
 
 
 
-
+===
 <a name="logspace"></a>
 #### [compute.logspace( a, b[, length] )](https://github.com/compute-io/logspace)
 
@@ -98,6 +99,7 @@ var arr = compute.logspace( 0, 2, 6 );
 ```
 
 
+===
 <a name="datespace"></a>
 #### [compute.datespace( start, stop[, length, opts] )](https://github.com/compute-io/datespace)
 
@@ -122,6 +124,7 @@ var arr = compute.datespace( start, stop, 6 );
 For function `options`, see the [compute-datespace](https://github.com/compute-io/datespace) module.
 
 
+===
 <a name="incrdatespace"></a>
 #### [compute.incrdatespace( start, stop[, increment, opts] )](https://github.com/compute-io/incrdatespace)
 
@@ -145,7 +148,7 @@ var arr = compute.incrdatespace( start, stop, '8sec' );
 For function `options`, see the [compute-incrdatespace](https://github.com/compute-io/incrdatespace) module.
 
 
-
+===
 <a name="zip"></a>
 #### [compute.zip( arr1, arr2,...[, opts] )](https://github.com/compute-io/zip)
 
@@ -159,6 +162,8 @@ var zipped = compute.zip( [1,2], ['a','b'] );
 For function `options`, see the [compute-zip](https://github.com/compute-io/zip) module.
 
 
+
+==
 <a name="unzip"></a>
 #### [compute.unzip( arr[, idx] )](https://github.com/compute-io/unzip)
 

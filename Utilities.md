@@ -4,7 +4,7 @@
 * [issorted](#issorted)
 * [flatten](#flatten)
 
-===
+---
 <a name="polyval"></a>
 #### [compute.polyval( coef, x[, opts] )](https://github.com/compute-io/polynomial)
 
@@ -41,7 +41,7 @@ For additional `options`, see [compute-polynomial](https://github.com/compute-io
 
 
 
-
+===
 <a name="find"></a>
 #### [compute.find( arr, [opts,] clbk )](https://github.com/compute-io/find)
 
@@ -66,7 +66,7 @@ var results = compute.find( arr, opts, condition );
 For further documentation, see the [compute-find](https://github.com/compute-io/find) module.
 
 
-
+===
 <a name="dims"></a>
 #### [compute.dims( arr[, max] )](https://github.com/compute-io/dims)
 
@@ -88,7 +88,7 @@ To limit the number of dimensions returned, set the `max` option.
 
 
 
-
+===
 <a name="issorted"></a>
 #### [compute.issorted( arr[, comparator] )](https://github.com/compute-io/issorted)
 
@@ -111,6 +111,7 @@ var bool = compute.issorted( [ 5, 4, 3, 2 ], descending );
 ```
 
 
+===
 <a name="flatten"></a>
 #### [compute.flatten( arr[, options] )](https://github.com/compute-io/flatten)
 
