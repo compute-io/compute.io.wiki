@@ -1,4 +1,13 @@
-* Statistics
+* [[Utilities | Utilities]]
+  - [polyval](Utilities#polyval)
+  - [find](Utilities#find)
+* [[Array Creation | Array Creation]]
+* [[Sorting and Reshaping Arrays | Sorting and Reshaping Arrays]]
+* [[Special Functions | Special Functions]]
+* [[Arithmetic | Arithmetic]]
+* [[Relational Operations | Relational Operations]]
+* [[Logical Operations | Logical Operations]]
+* [[Statistics | Statistics]]
   - [[Min | Statistics - Min]]
   - [[Max | Statistics - Max]]
   - [[Range | Statistics - Range]]
