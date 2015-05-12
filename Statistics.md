@@ -1,0 +1,85 @@
+- [[Min | Statistics - Min]]
+	- [min](compute-min)
+	- [argmin](compute-argmin)
+	- [nanmin](compute-nanmin)
+	- [argnanmin](compute-argnanmin)
+	- [incrmin](compute-incrmin)
+	- [mmin](compute-mmin)
+	- [cmin](compute-cmin)
+- [[Max | Statistics - Max]]
+	- [max](compute-max)
+	- [argmax](compute-argmax)
+	- [nanmax](compute-nanmax)
+	- [argnanmax](compute-argnanmax)
+	- [incrmax](compute-incrmax)
+	- [mmax](compute-mmax)
+	- [cmax](compute-cmax)
+- [[Range | Statistics - Range]]
+	- [range](compute-range)
+	- [nanrange](compute-nanrange)
+- [[Sum | Statistics - Sum]]
+	- [sum](compute-sum)
+	- [nansum](compute-nansum)
+	- [incrsum](compute-incrsum)
+	- [msum](compute-msum)
+	- [incrmsum](compute-incrmsum)
+	- [csum](compute-csum)
+- [[Product | Statistics - Prod]]
+	- [prod](compute-prod)
+	- [nanprod](compute-nanprod)
+	- [mprod](compute-mprod)
+	- [cprod](compute-cprod)
+- [[Arithmetic Mean | Statistics - Arithmetic Mean]]
+	- [mean](compute-mean)
+	- [nanmean](compute-nanmean)
+	- [incrmean](compute-incrmean)
+	- [mmean](compute-mmean)
+	- [incrmmean](compute-incrmmean)
+- [[Weighted Mean | Statistics - Weighted Mean]]
+	- [wmean](compute-wmean)
+- [[Geometric Mean | Statistics - Geometric Mean]]
+	- [gmean](compute-gmean)
+	- [nangmean](compute-nangmean)
+- [[Harmonic Mean | Statistics - Harmonic Mean]]
+	- [hmean](compute-hmean)
+	- [nanhmean](compute-nanhmean)
+- [[Quadratic Mean | Statistics - Quadratic Mean]]
+	- [qmean](compute-qmean)
+	- [nanqmean](compute-nanqmean)
+- [[Variance | Statistics - Variance]]
+	- [variance](compute-variance)
+	- [nanvariance](compute-nanvariance)
+	- [incrvariance](compute-incrvariance)
+	- [mvariance](compute-mvariance)
+	- [incrmvariance](compute-incrmvariance)
+- [[Standard Deviation | Statistics - StDev]]
+	- [stdev](compute-stdev)
+	- [nanstdev](compute-nanstdev)
+	- [incrstdev](compute-incrstdev)
+	- [mstdev](compute-mstdev)
+	- [incrmstdev](compute-incrmstdev)
+- [[Mode | Statistics - Mode]]
+	- [mode](compute-mode)  
+- [[Rank | Statistics - Rank]]
+	- [median](compute-median)
+	- [nanmedian](compute-nanmedian)
+	- [quantile](compute-quantile)
+	- [quantiles](compute-quantiles)
+	- [nanquantiles](compute-nanquantiles)
+	- [iqr](compute-iqr)
+	- [idr](compute-idr)
+	- [midrange](compute-midrange)
+	- [midhinge](compute-midhinge)
+	- [midsummary](compute-midsummary)
+	- [midmean](compute-midmean)
+	- [lmidmean](compute-lmidmean)
+	- [umidmean](compute-umidmean)
+	- [truncmean](compute-truncmean)
+	- [trimean](compute-trimean)
+- [[Skewness | Statistics - Skewness]]
+	- [skewness](compute-skewness)
+- [[Kurtosis | Statistics - Kurtosis]]
+	- [kurtosis](compute-kurtosis)
+- [[Multivariate | Statistics - Multivariate]]
+	- [covariance](compute-covariance)
+	- [pcorr](compute-pcorr)

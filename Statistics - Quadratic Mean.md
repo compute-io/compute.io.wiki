@@ -1,0 +1,2 @@
+- [qmean](compute-qmean)
+- [nanqmean](compute-nanqmean)

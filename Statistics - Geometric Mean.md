@@ -1,0 +1,2 @@
+- [gmean](compute-gmean)
+- [nangmean](compute-nangmean)

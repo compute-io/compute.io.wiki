@@ -1,0 +1,2 @@
+- [hmean](compute-hmean)
+- [nanhmean](compute-nanhmean)

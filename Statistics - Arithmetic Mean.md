@@ -1,0 +1,5 @@
+- [mean](compute-mean)
+- [nanmean](compute-nanmean)
+- [incrmean](compute-incrmean)
+- [mmean](compute-mmean)
+- [incrmmean](compute-incrmmean)
