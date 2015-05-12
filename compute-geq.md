@@ -1,4 +1,3 @@
-# geq
 #### [compute.geq( arr, x[, opts] )](https://github.com/compute-io/geq)
 
 Computes an element-wise comparison (greater than or equal to) for each input `array` element. `x` may either be an `array` of equal length or a single value (`number` or `string`).
