@@ -152,6 +152,7 @@
   - [hamdist](compute-hamming)
   - [tversky](compute-tversky-index)
 - [[Fluent Interface | Fluent Interface]]
-- [[Tests | Tests]]
 - [[Contributing | Contributing]]
+- [[Tests | Tests]]
+- [[License | License]]
   
