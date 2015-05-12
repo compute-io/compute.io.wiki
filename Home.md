@@ -6,8 +6,6 @@ $ npm install compute.io
 
 ## Usage
 
-To use compute,
-
 ``` javascript
 var compute = require( 'compute.io' );
 ```
