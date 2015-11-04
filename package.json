@@ -40,7 +40,9 @@
     "url": "https://github.com/compute-io/compute.io/issues"
   },
   "dependencies": {
-    "compute.io": "^0.106.0"
+    "compute.io": "^0.106.0",
+    "markdown-it": "^4.2.1",
+    "resolve": "^1.1.6"
   },
   "devDependencies": {},
   "licenses": [

@@ -1,0 +1,42 @@
+{
+	"polyval": {
+		"categories": [
+			"Utilities"
+		],
+		"related": []
+	},
+	"find": {
+		"categories": [
+			"Utilities"
+		],
+		"related": []
+	},
+	"dims": {
+		"categories": [
+			"Utilities"
+		],
+		"related": []
+	},
+	"issorted": {
+		"categories": [
+			"Utilities"
+		],
+		"related": []
+	},
+	"flatten": {
+		"categories": [
+			"Utilities"
+		],
+		"related": []
+	},
+	"erf": {
+		"categories": [
+			"Special Functions"
+		],
+		"related": [
+			"erfc",
+			"erfinv",
+			"erfcinv"
+		]
+	}
+}
